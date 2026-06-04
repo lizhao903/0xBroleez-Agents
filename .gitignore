@@ -14,10 +14,13 @@ out/
 output/
 *.log
 
-# Agent 各自的本地数据（财报 PDF 等，体积大且含具体标的，不入库）
-agents/*/data/*
-!agents/*/data/.gitkeep
-!agents/*/data/README.md
+# Agent 各自的本地数据：原始财报等二进制不入库（官方公开、体积大、可按 download.sh 重下），
+# 但保留说明 / 来源清单 / 下载脚本 / 校验文件，让仓库可自我复现并校验。
+agents/*/data/**/*.pdf
+agents/*/data/**/*.PDF
+agents/*/data/**/*.xls
+agents/*/data/**/*.xlsx
+agents/*/data/**/*.zip
 
 # OS / 编辑器
 .DS_Store
