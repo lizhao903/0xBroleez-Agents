@@ -1,0 +1,11 @@
+{
+  "//": "金融数据 MCP（E2 武装）。akshare-one-mcp（作者 zwldarren，基于 AKShare），免 token、免积分、零鉴权。用 uvx 拉起，不污染 conda base。",
+  "//install": "等价命令：claude mcp add akshare-one -- uvx akshare-one-mcp",
+  "//tools": "暴露 get_realtime_data / get_hist_data / get_basic_info / get_income_statement / get_balance_sheet / get_cash_flow / get_financial_metrics；symbol 直接传如 \"600036\"（不带 sh/sz 前缀）。",
+  "mcpServers": {
+    "akshare-one": {
+      "command": "uvx",
+      "args": ["akshare-one-mcp"]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "//": "金融分析师 Agent 的权限边界（E2 武装：给手脚、画线）。权限你来发，它越不过你画的线。",
+
+  "//data": "把本地财报 PDF/表格放进 ./data/，Agent 只在工作目录内读写；不要把读权限开到整个磁盘。",
+  "//web": "联网检索是开关：需要查最新公告/做研究时再放开 WebSearch/WebFetch；不想让它乱跑外网就移到 deny，只走给定数据源。",
+
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Write(./data/**)",
+      "Write(./out/**)",
+      "Bash(./.venv/bin/python:*)",
+      "Bash(uv run:*)",
+      "Bash(uvx akshare-one-mcp:*)",
+      "WebSearch",
+      "WebFetch"
+    ],
+    "deny": [
+      "Read(./**/.env)",
+      "Read(~/.ssh/**)",
+      "Bash(rm -rf:*)"
+    ]
+  },
+
+  "enableAllProjectMcpServers": true
+}

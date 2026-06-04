@@ -1,0 +1,6 @@
+# 金融分析师 Agent · Python 依赖（装进项目级 .venv，勿入 conda base）
+openpyxl>=3.1        # 把 DCF 模型写成带公式的 Excel（export_excel.py）
+# 说明：
+# - DCF / 可比公司 / CSV 三个脚本仅用标准库，无需第三方依赖。
+# - 行情 / 财报数据走 akshare-one MCP（uvx 拉起，见 .mcp.json），不在本 requirements 内。
+# - 扫描件 OCR 需另配 OCR 工具/MCP，本 Agent 默认只处理文本型 PDF。

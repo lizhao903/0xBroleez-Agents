@@ -1,0 +1,25 @@
+# Python 环境（项目级，不入库）
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# uv
+uv.lock
+
+# 产出物 / 临时文件
+*.xlsx
+*.csv
+out/
+output/
+*.log
+
+# Agent 各自的本地数据（财报 PDF 等，体积大且含具体标的，不入库）
+agents/*/data/*
+!agents/*/data/.gitkeep
+!agents/*/data/README.md
+
+# OS / 编辑器
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,11 @@
+[project]
+name = "claude-code-financial-analyst"
+version = "0.1.0"
+description = "用 Claude Code 搭一个金融分析师 Agent —— 配套视频系列的可复现现场"
+requires-python = ">=3.10"
+dependencies = [
+    "openpyxl>=3.1",
+]
+
+[tool.uv]
+# 项目级隔离：uv 在本目录建 .venv，绝不污染 conda base / 全局环境。
